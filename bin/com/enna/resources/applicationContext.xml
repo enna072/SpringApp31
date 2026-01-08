@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">  
+        
+        <bean id="accountEventPublisher" class="com.enna.publisher.AccountEventPublisher"/>
+        
+        <bean id="account" class="com.enna.beans.Account">
+        	<property name="publisher" ref="accountEventPublisher"/>
+        </bean>
+        
+        <bean id="handler" class="com.enna.eventhandler.AccountEventHandler"/>
+        
+   
+
+</beans>
